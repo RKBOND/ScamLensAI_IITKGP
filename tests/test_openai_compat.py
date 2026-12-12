@@ -395,6 +395,124 @@ class TestOpenAICompat(unittest.TestCase):
             if Path("assets/vm04-ca.crt").is_file():
                 self.assertIn("context", mock_urlopen.call_args.kwargs)
 
+    def test_whoisxml_401_disables_repeat_calls_and_falls_back_to_rdap(self) -> None:
+        from scamlens.intelligence.client import ThreatIntelligenceClient
+
+        resp_401 = MagicMock()
+        resp_401.status_code = 401
+        resp_rdap = MagicMock()
+        resp_rdap.status_code = 404
+
+        client = ThreatIntelligenceClient(use_mock=False)
+        client.whoisxml_api_key = "expired_key"
+
+        with patch("scamlens.intelligence.client.httpx.Client") as mock_http:
+            mock_get = mock_http.return_value.__enter__.return_value.get
+            mock_get.side_effect = [resp_401, resp_rdap, resp_rdap]
+
+            client.inspect_domain_whois_rdap("http://delhi-customs-narcotics.top/a")
+            client.inspect_domain_whois_rdap("http://delhi-customs-narcotics.top/b")
+
+        called_urls = [call.args[0] for call in mock_get.call_args_list]
+        whoisxml_calls = [u for u in called_urls if "whoisxmlapi.com" in u]
+        rdap_calls = [u for u in called_urls if "rdap.org" in u]
+        self.assertEqual(len(whoisxml_calls), 1)
+        self.assertEqual(len(rdap_calls), 2)
+
+    @patch("urllib.request.urlopen")
+    def test_check_reachability_uses_models_endpoint_zero_tokens(self, mock_urlopen: MagicMock) -> None:
+        # 1. No key on cloud provider skips network call
+        no_key_client = OpenAICompatibleClient(api_key="", provider="groq")
+        res_no_key = no_key_client.check_reachability()
+        self.assertFalse(res_no_key["reachable"])
+        self.assertEqual(res_no_key["status"], "no_key")
+        mock_urlopen.assert_not_called()
+
+        # 2. Live 200 on GET /models marks reachable with zero tokens
+        mock_resp = MagicMock()
+        mock_resp.status = 200
+        mock_resp.read.return_value = json.dumps({
+            "data": [{"id": "llama-3.3-70b-versatile"}]
+        }).encode("utf-8")
+        mock_urlopen.return_value.__enter__.return_value = mock_resp
+
+        ok_client = OpenAICompatibleClient(
+            api_key="gsk_test", provider="groq", model="llama-3.3-70b-versatile"
+        )
+        res_ok = ok_client.check_reachability()
+        self.assertTrue(res_ok["reachable"])
+        self.assertEqual(res_ok["status"], "online")
+        self.assertTrue(res_ok["model_found"])
+        self.assertTrue(res_ok["zero_token_check"])
+        req = mock_urlopen.call_args[0][0]
+        self.assertEqual(req.method, "GET")
+        self.assertTrue(req.full_url.endswith("/models"))
+
+        # 3. Network failure marks unreachable
+        mock_urlopen.side_effect = OSError("timed out")
+        res_down = ok_client.check_reachability()
+        self.assertFalse(res_down["reachable"])
+        self.assertEqual(res_down["status"], "unreachable")
+
+    @patch("scamlens.ai.openai_compat.time.sleep")
+    @patch("urllib.request.urlopen")
+    def test_http_429_retries_using_groq_try_again_delay(
+        self, mock_urlopen: MagicMock, mock_sleep: MagicMock
+    ) -> None:
+        import io
+        import urllib.error
+
+        err_payload = (
+            b'{"error":{"message":"Rate limit reached... Please try again in 7.86s.","code":"rate_limit_exceeded"}}'
+        )
+        http_429 = urllib.error.HTTPError(
+            url="https://api.groq.com/openai/v1/chat/completions",
+            code=429,
+            msg="Too Many Requests",
+            hdrs={},
+            fp=io.BytesIO(err_payload),
+        )
+        ok_resp = MagicMock()
+        ok_resp.read.return_value = json.dumps({
+            "choices": [{"message": {"content": "Recovered after rate limit"}}]
+        }).encode("utf-8")
+
+        mock_ctx = MagicMock()
+        mock_ctx.__enter__.return_value = ok_resp
+        mock_urlopen.side_effect = [http_429, mock_ctx]
+
+        client = OpenAICompatibleClient(api_key="gsk_test", provider="groq")
+        retries_seen = []
+        out = client.chat_completion(
+            messages=[{"role": "user", "content": "hello"}],
+            on_retry=retries_seen.append,
+        )["choices"][0]["message"]["content"]
+        self.assertEqual(out, "Recovered after rate limit")
+        mock_sleep.assert_called_once()
+        self.assertAlmostEqual(mock_sleep.call_args[0][0], 8.36, places=2)
+        self.assertEqual(len(retries_seen), 1)
+        self.assertEqual(retries_seen[0]["attempt"], 1)
+        self.assertEqual(retries_seen[0]["max_retries"], 3)
+        self.assertEqual(retries_seen[0]["status_code"], 429)
+
+    @patch("scamlens.ai.openai_compat.time.sleep")
+    @patch("urllib.request.urlopen")
+    def test_timeout_error_retries_with_backoff(
+        self, mock_urlopen: MagicMock, mock_sleep: MagicMock
+    ) -> None:
+        ok_resp = MagicMock()
+        ok_resp.read.return_value = json.dumps({
+            "choices": [{"message": {"content": "Recovered after timeout"}}]
+        }).encode("utf-8")
+        mock_ctx = MagicMock()
+        mock_ctx.__enter__.return_value = ok_resp
+        mock_urlopen.side_effect = [TimeoutError("timed out"), mock_ctx]
+
+        client = OpenAICompatibleClient(api_key="gsk_test", provider="groq")
+        out = client.generate_text("hello")
+        self.assertEqual(out, "Recovered after timeout")
+        mock_sleep.assert_called_once_with(1.5)
+
 
 if __name__ == "__main__":
     unittest.main()
