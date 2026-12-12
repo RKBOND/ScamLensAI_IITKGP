@@ -142,7 +142,7 @@ class OpenAICompatibleClient(BaseLLMClient):
         elif self.provider == "vllm" and settings.vllm_model:
             self.model = settings.vllm_model
         elif self.provider == "groq":
-            self.model = settings.groq_model or "llama-3.3-70b-versatile"
+            self.model = settings.groq_model or "openai/gpt-oss-20b"
         elif self.provider == "gemini":
             self.model = settings.gemini_model or "gemini-1.5-flash"
         elif self.provider == "openai":
@@ -152,7 +152,7 @@ class OpenAICompatibleClient(BaseLLMClient):
         elif self.provider == "vllm":
             self.model = "default"
         else:
-            self.model = "llama-3.3-70b-versatile"
+            self.model = "openai/gpt-oss-20b"
 
         # Vision model resolution
         if vision_model:
@@ -201,7 +201,7 @@ class OpenAICompatibleClient(BaseLLMClient):
             "User-Agent": "ScamLens-AI/0.1.0",
         }
         if self.api_key:
-            headers["Authorization"] = f"Bearer {self.api_key}"
+            headers["Authorization"] = "Bearer " + self.api_key
 
         req_data = json.dumps(payload).encode("utf-8")
         req = urllib.request.Request(endpoint, data=req_data, headers=headers, method="POST")
@@ -600,4 +600,3 @@ class OpenAICompatibleClient(BaseLLMClient):
             "evidence_items": collected_evidence,
             "turns": max_turns,
         }
-

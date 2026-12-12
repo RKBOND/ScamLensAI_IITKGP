@@ -95,7 +95,7 @@ curl -X POST https://api.groq.com/openai/v1/chat/completions \
   -H "Authorization: Bearer $GROQ_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "llama-3.3-70b-versatile",
+    "model": "openai/gpt-oss-20b",
     "messages": [{"role": "user", "content": "Reply with OK"}]
   }'
 ```
@@ -343,4 +343,3 @@ PYTHONPATH=src python3 -m unittest discover tests -v
 # Run reproducible evaluation benchmark (README §9 & §10)
 PYTHONPATH=src python3 benchmark/runner.py
 ```
-

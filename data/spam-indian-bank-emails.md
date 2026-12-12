@@ -79,13 +79,13 @@ Authentication-Results: mx.google.com; spf=pass (mail.server designates
 Received-SPF: pass (sender IP: 175.100.162.24 is authorized by hdfcbank.net)
 Message-ID: <1.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============1897353019210480090=="
+Content-Type: multipart/mixed; boundary="===============8495299961801030802=="
 
---===============1897353019210480090==
+--===============8495299961801030802==
 Content-Type: multipart/alternative;
- boundary="===============0484207553250377939=="
+ boundary="===============5154702607038959549=="
 
---===============0484207553250377939==
+--===============5154702607038959549==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -140,7 +140,7 @@ lely for the use of the individual to whom they are addressed. If you have re=
 ceived this transmission in error, please notify the sender immediately and d=
 elete this email from your system.
 
---===============0484207553250377939==
+--===============5154702607038959549==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -200,9 +200,9 @@ iately and delete this email from your system.</div>
 </body>
 </html>
 
---===============0484207553250377939==--
+--===============5154702607038959549==--
 
---===============1897353019210480090==
+--===============8495299961801030802==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="HDFC_Statement_Sep2026_4892.pdf"
@@ -211,7 +211,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIEhERkNfU3RhdGVtZW50X1NlcDIwMjZfNDg5Mi5wZGYKR2Vu
 ZXJhdGVkIGZvciBTY2FtTGVucy1BSSBQb0Mu
 
---===============1897353019210480090==--
+--===============8495299961801030802==--
 ```
 
 ---
@@ -235,9 +235,9 @@ Received-SPF: pass (sender IP: 115.112.234.18 is authorized by sbi.co.in)
 Message-ID: <2.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============5536454062743114745=="
+ boundary="===============4729313470443505889=="
 
---===============5536454062743114745==
+--===============4729313470443505889==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -275,7 +275,7 @@ Customer Care Toll-Free: 1800 1234 / 1800 2100 | Email: customercare@sbi.co.in
 
 State Bank of India - The Banker to Every Indian
 
---===============5536454062743114745==
+--===============4729313470443505889==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -321,7 +321,7 @@ er Care Toll-Free: 1800 1234 / 1800 2100 | Email: customercare@sbi.co.in<br/>=
 </body>
 </html>
 
---===============5536454062743114745==--
+--===============4729313470443505889==--
 ```
 
 ---
@@ -346,9 +346,9 @@ Received-SPF: pass (sender IP: 121.241.242.70 is authorized by licindia.in)
 Message-ID: <3.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============3551686097413338145=="
+ boundary="===============8856948630049711989=="
 
---===============3551686097413338145==
+--===============8856948630049711989==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -393,7 +393,7 @@ LIC Call Centre 24x7: 022-68276827 | IRDAI Reg No: 512
 
 LIC of India - Har Pal Aapke Saath
 
---===============3551686097413338145==
+--===============8856948630049711989==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -443,7 +443,7 @@ i - 400021<br/>LIC Call Centre 24x7: 022-68276827 | IRDAI Reg No: 512<br/><br=
 </body>
 </html>
 
---===============3551686097413338145==--
+--===============8856948630049711989==--
 ```
 
 ---
@@ -467,13 +467,13 @@ Received-SPF:
  pass (sender IP: 164.100.14.92 is authorized by incometax.gov.in)
 Message-ID: <4.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============7802998808374479939=="
+Content-Type: multipart/mixed; boundary="===============9007795873159203875=="
 
---===============7802998808374479939==
+--===============9007795873159203875==
 Content-Type: multipart/alternative;
- boundary="===============4715072640483701190=="
+ boundary="===============3387420073168696326=="
 
---===============4715072640483701190==
+--===============3387420073168696326==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -524,7 +524,7 @@ e-Filing Helpdesk Toll-Free: 1800 103 0025 / 1800 419 0025
 Government of India - Ministry of Finance - Central Board of Direct Taxes (CB=
 DT)
 
---===============4715072640483701190==
+--===============3387420073168696326==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -580,9 +580,9 @@ ndia - Ministry of Finance - Central Board of Direct Taxes (CBDT)</div>
 </body>
 </html>
 
---===============4715072640483701190==--
+--===============3387420073168696326==--
 
---===============7802998808374479939==
+--===============9007795873159203875==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="PAN_AXXXX1234X_AY2024-25_143_1.pdf"
@@ -591,7 +591,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIFBBTl9BWFhYWDEyMzRYX0FZMjAyNC0yNV8xNDNfMS5wZGYK
 R2VuZXJhdGVkIGZvciBTY2FtTGVucy1BSSBQb0Mu
 
---===============7802998808374479939==--
+--===============9007795873159203875==--
 ```
 
 ---
@@ -616,9 +616,9 @@ Received-SPF:
 Message-ID: <5.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============0637880857807762677=="
+ boundary="===============5239519603649158900=="
 
---===============0637880857807762677==
+--===============5239519603649158900==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -658,7 +658,7 @@ ndiapost.gov.in
 
 India Post - Delivering Trust Across Every Village and Town
 
---===============0637880857807762677==
+--===============5239519603649158900==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -705,7 +705,7 @@ ing Trust Across Every Village and Town</div>
 </body>
 </html>
 
---===============0637880857807762677==--
+--===============5239519603649158900==--
 ```
 
 ---
@@ -730,9 +730,9 @@ Received-SPF:
 Message-ID: <6.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============2552825096803577796=="
+ boundary="===============8175826005127301040=="
 
---===============2552825096803577796==
+--===============8175826005127301040==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -773,7 +773,7 @@ Note: This automated alert was generated by the SBI Core Banking System. Fail=
 ure to verify credentials within 24 hours will result in permanent closure of=
  account services.
 
---===============2552825096803577796==
+--===============8175826005127301040==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -824,7 +824,7 @@ l result in permanent closure of account services.</div>
 </body>
 </html>
 
---===============2552825096803577796==--
+--===============8175826005127301040==--
 ```
 
 ---
@@ -849,9 +849,9 @@ Received-SPF: fail (sender IP: 45.145.89.112 not authorized by icicibank.com)
 Message-ID: <7.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============0734192051946354655=="
+ boundary="===============5336963740799241253=="
 
---===============0734192051946354655==
+--===============5336963740799241253==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -894,7 +894,7 @@ CONFIDENTIALITY NOTICE: This email is confidential and contains proprietary r=
 eward entitlement data. If you are not the intended cardholder, immediately d=
 elete this communication.
 
---===============0734192051946354655==
+--===============5336963740799241253==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -946,7 +946,7 @@ d cardholder, immediately delete this communication.</div>
 </body>
 </html>
 
---===============0734192051946354655==--
+--===============5336963740799241253==--
 ```
 
 ---
@@ -970,9 +970,9 @@ Received-SPF: fail (domain hdfc-pan-update.online has no SPF record)
 Message-ID: <8.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============3199586380311985939=="
+ boundary="===============2258825139524886149=="
 
---===============3199586380311985939==
+--===============2258825139524886149==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1008,7 +1008,7 @@ Customer Safety Line: +91 9123456789 (Fraudulent)
 Notice: HDFC Bank will not be responsible for operational losses or penalty c=
 harges resulting from failure to update PAN credentials within the deadline.
 
---===============3199586380311985939==
+--===============2258825139524886149==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1056,7 +1056,7 @@ lting from failure to update PAN credentials within the deadline.</div>
 </body>
 </html>
 
---===============3199586380311985939==--
+--===============2258825139524886149==--
 ```
 
 ---
@@ -1080,9 +1080,9 @@ Received-SPF: softfail (unauthorized sending IP: 185.220.101.5)
 Message-ID: <9.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============8405710041096336305=="
+ boundary="===============6696497250848823127=="
 
---===============8405710041096336305==
+--===============6696497250848823127==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1125,7 +1125,7 @@ Helpdesk: support@axis-limit-boost.click (Fake) | Tel: 1800-419-5577 (Spoofed=
 Disclaimer: This email contains pre-approved confidential customer financial =
 offers. Unclaimed upgrades lapse automatically after 48 hours.
 
---===============8405710041096336305==
+--===============6696497250848823127==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1175,7 +1175,7 @@ e automatically after 48 hours.</div>
 </body>
 </html>
 
---===============8405710041096336305==--
+--===============6696497250848823127==--
 ```
 
 ---
@@ -1200,9 +1200,9 @@ Received-SPF: fail (sender IP 89.248.165.70 not authorized for pnbindia.in)
 Message-ID: <10.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============4290663482219244046=="
+ boundary="===============3193965557474443067=="
 
---===============4290663482219244046==
+--===============3193965557474443067==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1242,7 +1242,7 @@ Emergency Hotline: 1800-180-2222 (Spoofed text) | Portal: http://pnb-security=
 This is an automated emergency security alert. Punjab National Bank will not =
 be liable for delayed disputes after the 10-minute clearing window.
 
---===============4290663482219244046==
+--===============3193965557474443067==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1295,7 +1295,7 @@ tes after the 10-minute clearing window.</div>
 </body>
 </html>
 
---===============4290663482219244046==--
+--===============3193965557474443067==--
 ```
 
 ---
@@ -1318,13 +1318,13 @@ Authentication-Results: mx.google.com; spf=fail (mail.server designates
 Received-SPF: fail (unauthorized sender IP)
 Message-ID: <11.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============8318931728359201608=="
+Content-Type: multipart/mixed; boundary="===============7865907040374994671=="
 
---===============8318931728359201608==
+--===============7865907040374994671==
 Content-Type: multipart/alternative;
- boundary="===============8528143545415904897=="
+ boundary="===============7925978169289234619=="
 
---===============8528143545415904897==
+--===============7925978169289234619==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1371,7 +1371,7 @@ Notice: This communication is issued under the authority of the National Insu=
 rance Claims Redressal Tribunal. All payments made to the nodal officer are s=
 ubject to final clearance.
 
---===============8528143545415904897==
+--===============7925978169289234619==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1425,9 +1425,9 @@ e nodal officer are subject to final clearance.</div>
 </body>
 </html>
 
---===============8528143545415904897==--
+--===============7925978169289234619==--
 
---===============8318931728359201608==
+--===============7865907040374994671==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment;
@@ -1437,7 +1437,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIExJQ19Cb251c19EaXNidXJzZW1lbnRfU2FuY3Rpb25fTGV0
 dGVyLnBkZgpHZW5lcmF0ZWQgZm9yIFNjYW1MZW5zLUFJIFBvQy4=
 
---===============8318931728359201608==--
+--===============7865907040374994671==--
 ```
 
 ---
@@ -1461,9 +1461,9 @@ Received-SPF: softfail (sender IP: 103.145.22.8 is unauthorized)
 Message-ID: <12.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============8080070694724017879=="
+ boundary="===============3999723147768217790=="
 
---===============8080070694724017879==
+--===============3999723147768217790==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1506,7 +1506,7 @@ CONFIDENTIAL: This transmission is intended solely for the hospital patient/p=
 olicyholder named above. Unauthorized interception or failure to verify may v=
 oid policy coverage.
 
---===============8080070694724017879==
+--===============3999723147768217790==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1560,7 +1560,7 @@ y void policy coverage.</div>
 </body>
 </html>
 
---===============8080070694724017879==--
+--===============3999723147768217790==--
 ```
 
 ---
@@ -1586,9 +1586,9 @@ Received-SPF:
 Message-ID: <13.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============1849401179997495263=="
+ boundary="===============0342879056634454827=="
 
---===============1849401179997495263==
+--===============0342879056634454827==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1634,7 +1634,7 @@ Note: This automated notification was dispatched by the Department e-Refund G=
 ateway. Do not reply to this email; submit your bank credentials on the porta=
 l immediately.
 
---===============1849401179997495263==
+--===============0342879056634454827==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1690,7 +1690,7 @@ bank credentials on the portal immediately.</div>
 </body>
 </html>
 
---===============1849401179997495263==--
+--===============0342879056634454827==--
 ```
 
 ---
@@ -1714,13 +1714,13 @@ Authentication-Results: mx.google.com; spf=fail (mail.server designates
 Received-SPF: fail (sender domain incometax-notice-gov.in.net is fraudulent)
 Message-ID: <14.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============4545822116902994738=="
+Content-Type: multipart/mixed; boundary="===============8333108035092220626=="
 
---===============4545822116902994738==
+--===============8333108035092220626==
 Content-Type: multipart/alternative;
- boundary="===============6385339297365062897=="
+ boundary="===============5345276871494036034=="
 
---===============6385339297365062897==
+--===============5345276871494036034==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1769,7 +1769,7 @@ Official Portal: http://incometax-notice-gov.in.net (Malicious)
 WARNING: Obstructing an income tax investigation is a cognizable offence unde=
 r the Indian Penal Code and the Income-tax Act, 1961.
 
---===============6385339297365062897==
+--===============5345276871494036034==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1825,9 +1825,9 @@ nd the Income-tax Act, 1961.</div>
 </body>
 </html>
 
---===============6385339297365062897==--
+--===============5345276871494036034==--
 
---===============4545822116902994738==
+--===============8333108035092220626==
 Content-Type: application/zip
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment;
@@ -1837,7 +1837,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIElUX1N1bW1vbnNfTm90aWNlX0FZMjAyNF9TZWMxNDguemlw
 CkdlbmVyYXRlZCBmb3IgU2NhbUxlbnMtQUkgUG9DLg==
 
---===============4545822116902994738==--
+--===============8333108035092220626==--
 ```
 
 ---
@@ -1861,13 +1861,13 @@ Authentication-Results: mx.google.com; spf=fail (mail.server designates
 Received-SPF: fail (domain cbi-cybercell-gov.org is fraudulent)
 Message-ID: <15.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============5289506667328855267=="
+Content-Type: multipart/mixed; boundary="===============2678767894408681787=="
 
---===============5289506667328855267==
+--===============2678767894408681787==
 Content-Type: multipart/alternative;
- boundary="===============7830354815534376759=="
+ boundary="===============0036574939910146131=="
 
---===============7830354815534376759==
+--===============0036574939910146131==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -1921,7 +1921,7 @@ Emergency Control Room: http://cbi-cybercell-gov.org (Fraudulent Website)
 CONFIDENTIAL / RESTRICTED LAW ENFORCEMENT NOTICE - DISCLOSURE TO THIRD PARTIE=
 S IS AN OFFENCE UNDER THE OFFICIAL SECRETS ACT 1923.
 
---===============7830354815534376759==
+--===============0036574939910146131==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -1986,9 +1986,9 @@ v>
 </body>
 </html>
 
---===============7830354815534376759==--
+--===============0036574939910146131==--
 
---===============5289506667328855267==
+--===============2678767894408681787==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment;
@@ -1998,7 +1998,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIENCSV9BcnJlc3RfV2FycmFudF9QTUxBX0Nhc2VfODkyLnBk
 ZgpHZW5lcmF0ZWQgZm9yIFNjYW1MZW5zLUFJIFBvQy4=
 
---===============5289506667328855267==--
+--===============2678767894408681787==--
 ```
 
 ---
@@ -2021,13 +2021,13 @@ Authentication-Results: mx.google.com; spf=fail (mail.server designates
 Received-SPF: fail (sender IP 195.123.210.88 unauthorized)
 Message-ID: <16.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============8322433953382184913=="
+Content-Type: multipart/mixed; boundary="===============7680198762066892742=="
 
---===============8322433953382184913==
+--===============7680198762066892742==
 Content-Type: multipart/alternative;
- boundary="===============0053490622943835708=="
+ boundary="===============2950365429225103851=="
 
---===============0053490622943835708==
+--===============2950365429225103851==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -2077,7 +2077,7 @@ Portal: http://cybercrime-threat-cbi.live (Malicious)
 NOTICE: All telephone and internet traffic of the recipient is currently plac=
 ed under active telecom surveillance.
 
---===============0053490622943835708==
+--===============2950365429225103851==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -2137,9 +2137,9 @@ e recipient is currently placed under active telecom surveillance.</div>
 </body>
 </html>
 
---===============0053490622943835708==--
+--===============2950365429225103851==--
 
---===============8322433953382184913==
+--===============7680198762066892742==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment;
@@ -2149,7 +2149,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIEludGVycG9sX0NCSV9Ob3RpY2VfUmVkQ29ybmVyXzg5NDEu
 cGRmCkdlbmVyYXRlZCBmb3IgU2NhbUxlbnMtQUkgUG9DLg==
 
---===============8322433953382184913==--
+--===============7680198762066892742==--
 ```
 
 ---
@@ -2172,13 +2172,13 @@ Authentication-Results: mx.google.com; spf=fail (mail.server designates
 Received-SPF: softfail (unauthorized sending IP: 193.109.111.4)
 Message-ID: <17.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============8614094339815176128=="
+Content-Type: multipart/mixed; boundary="===============2057764982614231007=="
 
---===============8614094339815176128==
+--===============2057764982614231007==
 Content-Type: multipart/alternative;
- boundary="===============6214472086032945005=="
+ boundary="===============1444350748279312266=="
 
---===============6214472086032945005==
+--===============1444350748279312266==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -2234,7 +2234,7 @@ Portal: http://customs-clearance-in.org (Phishing Site)
 DISCLAIMER: Smuggling undeclared currency into the Republic of India is a non=
 -bailable offence under the Customs Act 1962.
 
---===============6214472086032945005==
+--===============1444350748279312266==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -2298,9 +2298,9 @@ f India is a non-bailable offence under the Customs Act 1962.</div>
 </body>
 </html>
 
---===============6214472086032945005==--
+--===============1444350748279312266==--
 
---===============8614094339815176128==
+--===============2057764982614231007==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment;
@@ -2310,7 +2310,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIEN1c3RvbXNfRGV0ZW50aW9uX01lbW9fQk9NXzQxMDIucGRm
 CkdlbmVyYXRlZCBmb3IgU2NhbUxlbnMtQUkgUG9DLg==
 
---===============8614094339815176128==--
+--===============2057764982614231007==--
 ```
 
 ---
@@ -2334,13 +2334,13 @@ Authentication-Results: mx.google.com; spf=fail (mail.server designates
 Received-SPF: fail (sender domain delhi-customs-narcotics.top is fake)
 Message-ID: <18.eml@scamlens.local>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============5551857152701114515=="
+Content-Type: multipart/mixed; boundary="===============8721964981160659399=="
 
---===============5551857152701114515==
+--===============8721964981160659399==
 Content-Type: multipart/alternative;
- boundary="===============5476692093329811216=="
+ boundary="===============4677703529558250629=="
 
---===============5476692093329811216==
+--===============4677703529558250629==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -2395,7 +2395,7 @@ Portal: http://delhi-customs-narcotics.top (Malicious)
 NOTICE UNDER NDPS ACT: Providing false statements or evading narcotics summon=
 s will lead to immediate asset confiscation.
 
---===============5476692093329811216==
+--===============4677703529558250629==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -2458,9 +2458,9 @@ ons will lead to immediate asset confiscation.</div>
 </body>
 </html>
 
---===============5476692093329811216==--
+--===============4677703529558250629==--
 
---===============5551857152701114515==
+--===============8721964981160659399==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment;
@@ -2470,7 +2470,7 @@ MIME-Version: 1.0
 TW9jayBmaWxlIGNvbnRlbnQgZm9yIE5DQl9GSVJfTmFyY290aWNzX1NlaXp1cmVfTm90aWNlXzc0
 MS5wZGYKR2VuZXJhdGVkIGZvciBTY2FtTGVucy1BSSBQb0Mu
 
---===============5551857152701114515==--
+--===============8721964981160659399==--
 ```
 
 ---
@@ -2494,9 +2494,9 @@ Received-SPF: softfail (sender IP: 104.21.34.8 unauthorized)
 Message-ID: <19.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============4072322446349842007=="
+ boundary="===============7833485984721274868=="
 
---===============4072322446349842007==
+--===============7833485984721274868==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -2539,7 +2539,7 @@ Portal: http://bijli-bill-pay.xyz (Phishing Site)
 DISCLAIMER: Power once disconnected from the sub-station will require branch =
 physical inspection and a 48-hour delay for restoration.
 
---===============4072322446349842007==
+--===============7833485984721274868==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -2592,7 +2592,7 @@ ion and a 48-hour delay for restoration.</div>
 </body>
 </html>
 
---===============4072322446349842007==--
+--===============7833485984721274868==--
 ```
 
 ---
@@ -2617,9 +2617,9 @@ Received-SPF: fail (domain indiapost-parcel-delivery.top is unauthorized)
 Message-ID: <20.eml@scamlens.local>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============6736181377684747106=="
+ boundary="===============7595860810260065905=="
 
---===============6736181377684747106==
+--===============7595860810260065905==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -2663,7 +2663,7 @@ Website: http://indiapost-parcel-delivery.top (Malicious Domain)
 NOTICE: India Post will not be liable for parcels returned to origin or disca=
 rded after the 24-hour redelivery window.
 
---===============6736181377684747106==
+--===============7595860810260065905==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -2718,7 +2718,7 @@ CE: India Post will not be liable for parcels returned to origin or discarded=
 </body>
 </html>
 
---===============6736181377684747106==--
+--===============7595860810260065905==--
 ```
 
 ---

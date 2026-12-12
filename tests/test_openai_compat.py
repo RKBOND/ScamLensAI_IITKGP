@@ -24,7 +24,6 @@ class TestOpenAICompat(unittest.TestCase):
         self.assertEqual(groq_client.base_url, "https://api.groq.com/openai/v1")
         self.assertEqual(groq_client.model, settings.groq_model)
         self.assertEqual(groq_client.vision_model, settings.groq_vision_model)
-
         # Test Ollama preset (local)
         ollama_client = get_ai_client("ollama")
         self.assertEqual(ollama_client.base_url, "http://localhost:11434/v1")
