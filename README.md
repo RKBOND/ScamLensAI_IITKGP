@@ -1,5 +1,5 @@
-# ScamLens-AI
-### Multimodal Agentic AI for Scam Detection, Investigation and Response
+# ScamLens-AI - IITKGP Capstone Project
+### Multimodal Agentic AI for Scam Detection, Investigation and Response  
 
 
 **Project type:** Open-source AI project  
